@@ -60,6 +60,7 @@ class TranslationFilesController extends AbstractModuleController
             $file = $this->translationFiles->export($node, array_values(array_map('strval', $languages)), $format, null, $workspace, $contentRepository);
         } catch (\Throwable $e) {
             $this->addFlashMessage($this->message($e), '', \Neos\Error\Messages\Message::SEVERITY_ERROR);
+            // nosemgrep: symfony-non-literal-redirect -- redirects to this controller's own action; only node and format are arguments
             $this->redirect('index', null, null, ['node' => $node, 'format' => $format], 0, 303, 'html');
         }
         $this->response->setContentType($file['type']);

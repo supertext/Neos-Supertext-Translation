@@ -56,6 +56,7 @@ const KEPT = [['links', '<a '], ['node links', 'node://'], ['asset links', 'asse
 
 // --- Content repository (Neos 9, DBAL content graph of the "default" repository) ---------
 const db = await mysql.createConnection(need('DATABASE_URL'));
+// nosemgrep: node-mysql-sqli -- test helper; table names are constants, values are bound parameters
 const q = async (sql, params = []) => (await db.query(sql, params))[0];
 const T = { node: 'cr_default_p_graph_node', h: 'cr_default_p_graph_hierarchyrelation', dsp: 'cr_default_p_graph_dimensionspacepoints', ws: 'cr_default_p_graph_workspace' };
 const json = (v) => (typeof v === 'string' ? JSON.parse(v) : v ?? {});

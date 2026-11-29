@@ -37,5 +37,7 @@ RUN chmod +x /usr/local/bin/neos-entrypoint
 
 # No VOLUME instruction: Railway rejects it and mounts its own volume at /data.
 # Locally: docker run -v neosdemo:/data ...
+# nosemgrep: missing-user-entrypoint -- demo image: Apache starts as root to bind the port and runs PHP as www-data
 ENTRYPOINT ["neos-entrypoint"]
+# nosemgrep: missing-user -- demo image: Apache starts as root to bind the port and runs PHP as www-data
 CMD ["apache2-foreground"]

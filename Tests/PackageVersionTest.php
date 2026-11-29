@@ -44,6 +44,7 @@ namespace {
         check('unknown', PackageVersion::get(), 'no Composer runtime');
         // Same checks again with the Composer stub loaded.
         putenv('PACKAGE_VERSION_STUB=1');
+        // nosemgrep: exec-use -- test re-runs itself with PHP_BINARY, all arguments escaped
         passthru(escapeshellarg(PHP_BINARY) . ' ' . escapeshellarg(__FILE__), $code);
         exit($code);
     }
