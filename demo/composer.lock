@@ -668,16 +668,16 @@
         },
         {
             "name": "composer/xdebug-handler",
-            "version": "3.0.5",
+            "version": "3.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/xdebug-handler.git",
-                "reference": "6c1925561632e83d60a44492e0b344cf48ab85ef"
+                "reference": "9ade436e94b5a869a88b8306d993c25538d3b478"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/xdebug-handler/zipball/6c1925561632e83d60a44492e0b344cf48ab85ef",
-                "reference": "6c1925561632e83d60a44492e0b344cf48ab85ef",
+                "url": "https://api.github.com/repos/composer/xdebug-handler/zipball/9ade436e94b5a869a88b8306d993c25538d3b478",
+                "reference": "9ade436e94b5a869a88b8306d993c25538d3b478",
                 "shasum": ""
             },
             "require": {
@@ -686,8 +686,8 @@
                 "psr/log": "^1 || ^2 || ^3"
             },
             "require-dev": {
-                "phpstan/phpstan": "^1.0",
-                "phpstan/phpstan-strict-rules": "^1.1",
+                "phpstan/phpstan": "^1.11 || ^2.0",
+                "phpstan/phpstan-strict-rules": "^1.1 || ^2.0",
                 "phpunit/phpunit": "^8.5 || ^9.6 || ^10.5"
             },
             "type": "library",
@@ -714,7 +714,7 @@
             "support": {
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/xdebug-handler/issues",
-                "source": "https://github.com/composer/xdebug-handler/tree/3.0.5"
+                "source": "https://github.com/composer/xdebug-handler/tree/3.1.0"
             },
             "funding": [
                 {
@@ -724,13 +724,9 @@
                 {
                     "url": "https://github.com/composer",
                     "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/composer/composer",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2024-05-06T16:37:16+00:00"
+            "time": "2026-11-25T19:20:28+00:00"
         },
         {
             "name": "doctrine/annotations",
@@ -1985,16 +1981,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.0",
+            "version": "7.17.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654"
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f61ba5ea0a55032a55ddbb72cab7d307c1043654",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
                 "shasum": ""
             },
             "require": {
@@ -2093,7 +2089,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.2"
             },
             "funding": [
                 {
@@ -2109,7 +2105,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:49:11+00:00"
+            "time": "2026-12-01T23:28:22+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -2378,16 +2374,16 @@
         },
         {
             "name": "justinrainbow/json-schema",
-            "version": "6.15.1",
+            "version": "6.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/jsonrainbow/json-schema.git",
-                "reference": "24021a898c17193ed7c2111b5fbf1c6486ae85ff"
+                "reference": "17a3a7903640817c1a4878d7c71c0221f9b5de97"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/jsonrainbow/json-schema/zipball/24021a898c17193ed7c2111b5fbf1c6486ae85ff",
-                "reference": "24021a898c17193ed7c2111b5fbf1c6486ae85ff",
+                "url": "https://api.github.com/repos/jsonrainbow/json-schema/zipball/17a3a7903640817c1a4878d7c71c0221f9b5de97",
+                "reference": "17a3a7903640817c1a4878d7c71c0221f9b5de97",
                 "shasum": ""
             },
             "require": {
@@ -2403,6 +2399,9 @@
                 "phpspec/prophecy": "^1.19",
                 "phpstan/phpstan": "^1.12",
                 "phpunit/phpunit": "^8.5"
+            },
+            "suggest": {
+                "ext-intl": "Required to validate the idn-hostname format in Draft-07 and Draft 2019-09"
             },
             "bin": [
                 "bin/validate-json"
@@ -2437,7 +2436,7 @@
             ],
             "support": {
                 "issues": "https://github.com/jsonrainbow/json-schema/issues",
-                "source": "https://github.com/jsonrainbow/json-schema/tree/6.15.1"
+                "source": "https://github.com/jsonrainbow/json-schema/tree/6.16.0"
             },
             "funding": [
                 {
@@ -2445,7 +2444,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-24T20:35:12+00:00"
+            "time": "2026-11-27T15:41:07+00:00"
         },
         {
             "name": "laminas/laminas-code",
@@ -2840,16 +2839,16 @@
         },
         {
             "name": "neos/cache",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/cache.git",
-                "reference": "991cde5228b6e2aedc970098b6ff30be3ebcaa3f"
+                "reference": "f019abdbca836706efecff7abe68e057af4ba92c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/cache/zipball/991cde5228b6e2aedc970098b6ff30be3ebcaa3f",
-                "reference": "991cde5228b6e2aedc970098b6ff30be3ebcaa3f",
+                "url": "https://api.github.com/repos/neos/cache/zipball/f019abdbca836706efecff7abe68e057af4ba92c",
+                "reference": "f019abdbca836706efecff7abe68e057af4ba92c",
                 "shasum": ""
             },
             "require": {
@@ -2893,7 +2892,7 @@
             "description": "Neos Cache Framework",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/cache/tree/9.2.4"
+                "source": "https://github.com/neos/cache/tree/9.2.5"
             },
             "funding": [
                 {
@@ -2901,20 +2900,20 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-10-30T20:58:21+00:00"
+            "time": "2026-12-01T09:10:12+00:00"
         },
         {
             "name": "neos/composer-plugin",
-            "version": "2.1.3",
+            "version": "2.1.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/composer-plugin.git",
-                "reference": "6f148a5c61bb9b5f03f064c1f74829381c3fdaca"
+                "reference": "a714b4afc1fef79673deefb8247edf82be5981da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/composer-plugin/zipball/6f148a5c61bb9b5f03f064c1f74829381c3fdaca",
-                "reference": "6f148a5c61bb9b5f03f064c1f74829381c3fdaca",
+                "url": "https://api.github.com/repos/neos/composer-plugin/zipball/a714b4afc1fef79673deefb8247edf82be5981da",
+                "reference": "a714b4afc1fef79673deefb8247edf82be5981da",
                 "shasum": ""
             },
             "require": {
@@ -2952,20 +2951,20 @@
                     "type": "custom"
                 }
             ],
-            "time": "2021-12-08T07:52:06+00:00"
+            "time": "2026-12-01T09:46:28+00:00"
         },
         {
             "name": "neos/contentgraph-doctrinedbaladapter",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/contentgraph-doctrinedbaladapter.git",
-                "reference": "4108e5611400de99f2b941200db0d8163621fb2c"
+                "reference": "e7dcabf21f37734db13890a46ac1674e1f330fd3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/contentgraph-doctrinedbaladapter/zipball/4108e5611400de99f2b941200db0d8163621fb2c",
-                "reference": "4108e5611400de99f2b941200db0d8163621fb2c",
+                "url": "https://api.github.com/repos/neos/contentgraph-doctrinedbaladapter/zipball/e7dcabf21f37734db13890a46ac1674e1f330fd3",
+                "reference": "e7dcabf21f37734db13890a46ac1674e1f330fd3",
                 "shasum": ""
             },
             "require": {
@@ -2999,20 +2998,20 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-10-09T17:15:15+00:00"
+            "time": "2026-11-27T09:05:11+00:00"
         },
         {
             "name": "neos/contentrepository-core",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/contentrepository-core.git",
-                "reference": "1366b0f2ee22e19801fe684d3d81ecc8d842f538"
+                "reference": "8ea68472ec0612ff55840dca694f47dad72b14ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/contentrepository-core/zipball/1366b0f2ee22e19801fe684d3d81ecc8d842f538",
-                "reference": "1366b0f2ee22e19801fe684d3d81ecc8d842f538",
+                "url": "https://api.github.com/repos/neos/contentrepository-core/zipball/8ea68472ec0612ff55840dca694f47dad72b14ff",
+                "reference": "8ea68472ec0612ff55840dca694f47dad72b14ff",
                 "shasum": ""
             },
             "require": {
@@ -3057,11 +3056,11 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-10-09T14:32:11+00:00"
+            "time": "2026-11-24T13:01:26+00:00"
         },
         {
             "name": "neos/contentrepository-dbal",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/contentrepository-dbal.git",
@@ -3105,7 +3104,7 @@
         },
         {
             "name": "neos/contentrepository-export",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/contentrepository-export.git",
@@ -3158,7 +3157,7 @@
         },
         {
             "name": "neos/contentrepository-nodeaccess",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/contentrepository-nodeaccess.git",
@@ -3282,7 +3281,7 @@
         },
         {
             "name": "neos/contentrepository-nodemigration",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/contentrepository-nodemigration.git",
@@ -3418,7 +3417,7 @@
         },
         {
             "name": "neos/contentrepository-structureadjustment",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/contentrepository-structureadjustment.git",
@@ -3554,16 +3553,16 @@
         },
         {
             "name": "neos/contentrepositoryregistry",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/contentrepositoryregistry.git",
-                "reference": "2c1c28b4571c48e5250066587ae856179c81569f"
+                "reference": "df14bd040f0ebf38b54a7645a8901d82dc83af60"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/contentrepositoryregistry/zipball/2c1c28b4571c48e5250066587ae856179c81569f",
-                "reference": "2c1c28b4571c48e5250066587ae856179c81569f",
+                "url": "https://api.github.com/repos/neos/contentrepositoryregistry/zipball/df14bd040f0ebf38b54a7645a8901d82dc83af60",
+                "reference": "df14bd040f0ebf38b54a7645a8901d82dc83af60",
                 "shasum": ""
             },
             "require": {
@@ -3598,20 +3597,20 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-09-17T13:11:32+00:00"
+            "time": "2026-10-27T11:09:38+00:00"
         },
         {
             "name": "neos/demo",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/Neos.Demo.git",
-                "reference": "4cc8096c4fa42b4142eaa7d8debf0787737b53c3"
+                "reference": "8d803cccd632cab02473e25748cf0dc8db3019d1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/Neos.Demo/zipball/4cc8096c4fa42b4142eaa7d8debf0787737b53c3",
-                "reference": "4cc8096c4fa42b4142eaa7d8debf0787737b53c3",
+                "url": "https://api.github.com/repos/neos/Neos.Demo/zipball/8d803cccd632cab02473e25748cf0dc8db3019d1",
+                "reference": "8d803cccd632cab02473e25748cf0dc8db3019d1",
                 "shasum": ""
             },
             "require": {
@@ -3732,7 +3731,7 @@
             "description": "Site package for the Neos Demo Site",
             "support": {
                 "issues": "https://github.com/neos/Neos.Demo/issues",
-                "source": "https://github.com/neos/Neos.Demo/tree/9.2.0"
+                "source": "https://github.com/neos/Neos.Demo/tree/9.2.2"
             },
             "funding": [
                 {
@@ -3740,11 +3739,11 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-09-01T10:16:34+00:00"
+            "time": "2026-10-31T22:58:56+00:00"
         },
         {
             "name": "neos/diff",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/diff.git",
@@ -3785,7 +3784,7 @@
         },
         {
             "name": "neos/eel",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/eel.git",
@@ -3821,7 +3820,7 @@
             ],
             "description": "The Embedded Expression Language (Eel) is a building block for creating Domain Specific Languages",
             "support": {
-                "source": "https://github.com/neos/eel/tree/9.2.4"
+                "source": "https://github.com/neos/eel/tree/9.2.5"
             },
             "funding": [
                 {
@@ -3833,7 +3832,7 @@
         },
         {
             "name": "neos/error-messages",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/error-messages.git",
@@ -3864,7 +3863,7 @@
             "description": "Flow error messages",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/error-messages/tree/9.2.4"
+                "source": "https://github.com/neos/error-messages/tree/9.2.5"
             },
             "funding": [
                 {
@@ -3976,16 +3975,16 @@
         },
         {
             "name": "neos/flow",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/flow.git",
-                "reference": "08af9efcc4fe92a756f83808da2dc722c54e05aa"
+                "reference": "f7991fb92cac446dd56447a911e258f5309f3b98"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/flow/zipball/08af9efcc4fe92a756f83808da2dc722c54e05aa",
-                "reference": "08af9efcc4fe92a756f83808da2dc722c54e05aa",
+                "url": "https://api.github.com/repos/neos/flow/zipball/f7991fb92cac446dd56447a911e258f5309f3b98",
+                "reference": "f7991fb92cac446dd56447a911e258f5309f3b98",
                 "shasum": ""
             },
             "require": {
@@ -4022,7 +4021,7 @@
                 "psr/container": "^1.0",
                 "psr/http-client": "^1.0",
                 "psr/http-factory": "^1.0",
-                "psr/http-message": "^1.0",
+                "psr/http-message": "^1.0 || ^2.0",
                 "psr/http-server-handler": "^1.0",
                 "psr/http-server-middleware": "^1.0",
                 "psr/log": "^2.0 || ^3.0",
@@ -4075,7 +4074,7 @@
             "description": "Flow Application Framework",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/flow/tree/9.2.4"
+                "source": "https://github.com/neos/flow/tree/9.2.5"
             },
             "funding": [
                 {
@@ -4083,11 +4082,11 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-19T07:13:23+00:00"
+            "time": "2026-12-01T09:37:13+00:00"
         },
         {
             "name": "neos/flow-log",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/flow-log.git",
@@ -4128,7 +4127,7 @@
             "description": "Flow Framework Logger",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/flow-log/tree/9.2.4"
+                "source": "https://github.com/neos/flow-log/tree/9.2.5"
             },
             "funding": [
                 {
@@ -4140,16 +4139,16 @@
         },
         {
             "name": "neos/fluid-adaptor",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/fluidadaptor.git",
-                "reference": "c9153954605ff1b3ec9b796d82a1fe15685f6020"
+                "reference": "0b6a3196da74ccd5f4776314c4c9b4d75ac5b61b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/fluidadaptor/zipball/c9153954605ff1b3ec9b796d82a1fe15685f6020",
-                "reference": "c9153954605ff1b3ec9b796d82a1fe15685f6020",
+                "url": "https://api.github.com/repos/neos/fluidadaptor/zipball/0b6a3196da74ccd5f4776314c4c9b4d75ac5b61b",
+                "reference": "0b6a3196da74ccd5f4776314c4c9b4d75ac5b61b",
                 "shasum": ""
             },
             "require": {
@@ -4173,7 +4172,7 @@
             ],
             "description": "Fluid Templating Framework Adaptor",
             "support": {
-                "source": "https://github.com/neos/fluidadaptor/tree/9.2.4"
+                "source": "https://github.com/neos/fluidadaptor/tree/9.2.5"
             },
             "funding": [
                 {
@@ -4181,20 +4180,20 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-09-16T14:02:41+00:00"
+            "time": "2026-12-01T09:10:12+00:00"
         },
         {
             "name": "neos/fusion",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/fusion.git",
-                "reference": "3f08bc481020a82599823d770e00bae4e8a062f7"
+                "reference": "93d30d564f71b67012a7d897b90c7af2d19644c6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/fusion/zipball/3f08bc481020a82599823d770e00bae4e8a062f7",
-                "reference": "3f08bc481020a82599823d770e00bae4e8a062f7",
+                "url": "https://api.github.com/repos/neos/fusion/zipball/93d30d564f71b67012a7d897b90c7af2d19644c6",
+                "reference": "93d30d564f71b67012a7d897b90c7af2d19644c6",
                 "shasum": ""
             },
             "require": {
@@ -4207,7 +4206,8 @@
                 "neos/utility-arrays": "*",
                 "neos/utility-objecthandling": "*",
                 "neos/utility-unicode": "*",
-                "php": "^8.4"
+                "php": "^8.4",
+                "symfony/serializer": "^6.3"
             },
             "replace": {
                 "typo3/typoscript": "self.version"
@@ -4319,11 +4319,11 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-08-23T16:15:30+00:00"
+            "time": "2026-11-27T20:31:52+00:00"
         },
         {
             "name": "neos/fusion-afx",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/fusion-afx.git",
@@ -4431,7 +4431,7 @@
         },
         {
             "name": "neos/http-factories",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/http-factories.git",
@@ -4467,7 +4467,7 @@
             "description": "PSR-17 HTTP Factories",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/http-factories/tree/9.2.4"
+                "source": "https://github.com/neos/http-factories/tree/9.2.5"
             },
             "funding": [
                 {
@@ -4622,16 +4622,16 @@
         },
         {
             "name": "neos/media",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/media.git",
-                "reference": "f8170e45e84be3f6f1d13eb3d44d0085ae952f94"
+                "reference": "9b553db77399dd65ecc83f7369a8a62742682743"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/media/zipball/f8170e45e84be3f6f1d13eb3d44d0085ae952f94",
-                "reference": "f8170e45e84be3f6f1d13eb3d44d0085ae952f94",
+                "url": "https://api.github.com/repos/neos/media/zipball/9b553db77399dd65ecc83f7369a8a62742682743",
+                "reference": "9b553db77399dd65ecc83f7369a8a62742682743",
                 "shasum": ""
             },
             "require": {
@@ -4764,20 +4764,20 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-09-01T10:27:31+00:00"
+            "time": "2026-11-12T15:02:35+00:00"
         },
         {
             "name": "neos/media-browser",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/media-browser.git",
-                "reference": "23f793f59da531fd6ed8c21ef183fed8829259cb"
+                "reference": "b2161966e1db6dfb0e7d05fe4fc8bc674f4d2d83"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/media-browser/zipball/23f793f59da531fd6ed8c21ef183fed8829259cb",
-                "reference": "23f793f59da531fd6ed8c21ef183fed8829259cb",
+                "url": "https://api.github.com/repos/neos/media-browser/zipball/b2161966e1db6dfb0e7d05fe4fc8bc674f4d2d83",
+                "reference": "b2161966e1db6dfb0e7d05fe4fc8bc674f4d2d83",
                 "shasum": ""
             },
             "require": {
@@ -4899,20 +4899,20 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-10-09T07:35:22+00:00"
+            "time": "2026-11-27T20:13:21+00:00"
         },
         {
             "name": "neos/neos",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/neos.git",
-                "reference": "effca027cd0c95304abccd0c0ba605bc563c54c6"
+                "reference": "3a4f7672a4b0a80d979b53aa9df85391c39083e2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/neos/zipball/effca027cd0c95304abccd0c0ba605bc563c54c6",
-                "reference": "effca027cd0c95304abccd0c0ba605bc563c54c6",
+                "url": "https://api.github.com/repos/neos/neos/zipball/3a4f7672a4b0a80d979b53aa9df85391c39083e2",
+                "reference": "3a4f7672a4b0a80d979b53aa9df85391c39083e2",
                 "shasum": ""
             },
             "require": {
@@ -5061,7 +5061,7 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-10-09T17:18:44+00:00"
+            "time": "2026-12-01T09:52:13+00:00"
         },
         {
             "name": "neos/neos-ui",
@@ -5225,16 +5225,16 @@
         },
         {
             "name": "neos/nodetypes-assetlist",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/nodetypes-assetlist.git",
-                "reference": "d56743f00ecb0b9c000091c3a4b6cc689c2fd686"
+                "reference": "104240a721586c57fac4ab1e4398e41b53eb408d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/nodetypes-assetlist/zipball/d56743f00ecb0b9c000091c3a4b6cc689c2fd686",
-                "reference": "d56743f00ecb0b9c000091c3a4b6cc689c2fd686",
+                "url": "https://api.github.com/repos/neos/nodetypes-assetlist/zipball/104240a721586c57fac4ab1e4398e41b53eb408d",
+                "reference": "104240a721586c57fac4ab1e4398e41b53eb408d",
                 "shasum": ""
             },
             "require": {
@@ -5348,11 +5348,11 @@
                     "type": "custom"
                 }
             ],
-            "time": "2025-08-19T07:49:45+00:00"
+            "time": "2026-11-09T10:25:14+00:00"
         },
         {
             "name": "neos/nodetypes-basemixins",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/nodetypes-basemixins.git",
@@ -5478,7 +5478,7 @@
         },
         {
             "name": "neos/nodetypes-contentreferences",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/nodetypes-contentreferences.git",
@@ -5604,7 +5604,7 @@
         },
         {
             "name": "neos/nodetypes-html",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/nodetypes-html.git",
@@ -5731,7 +5731,7 @@
         },
         {
             "name": "neos/nodetypes-navigation",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/nodetypes-navigation.git",
@@ -6118,16 +6118,16 @@
         },
         {
             "name": "neos/timeable-node-visibility",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/timeable-node-visibility.git",
-                "reference": "e96d55e5b11b00608fb7fe5e4e206438527d5901"
+                "reference": "71c1561e12741bdd77dcb0ddd861d84aa37f6f0e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/timeable-node-visibility/zipball/e96d55e5b11b00608fb7fe5e4e206438527d5901",
-                "reference": "e96d55e5b11b00608fb7fe5e4e206438527d5901",
+                "url": "https://api.github.com/repos/neos/timeable-node-visibility/zipball/71c1561e12741bdd77dcb0ddd861d84aa37f6f0e",
+                "reference": "71c1561e12741bdd77dcb0ddd861d84aa37f6f0e",
                 "shasum": ""
             },
             "require": {
@@ -6225,11 +6225,11 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-07-24T13:22:40+00:00"
+            "time": "2026-11-27T09:35:19+00:00"
         },
         {
             "name": "neos/utility-arrays",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/utility-arrays.git",
@@ -6267,7 +6267,7 @@
             "description": "Flow Array Utilities",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/utility-arrays/tree/9.2.4"
+                "source": "https://github.com/neos/utility-arrays/tree/9.2.5"
             },
             "funding": [
                 {
@@ -6279,7 +6279,7 @@
         },
         {
             "name": "neos/utility-files",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/utility-files.git",
@@ -6317,7 +6317,7 @@
             "description": "Flow Files Utilities",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/utility-files/tree/9.2.4"
+                "source": "https://github.com/neos/utility-files/tree/9.2.5"
             },
             "funding": [
                 {
@@ -6329,7 +6329,7 @@
         },
         {
             "name": "neos/utility-mediatypes",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/utility-mediatypes.git",
@@ -6366,7 +6366,7 @@
             "description": "Flow Media Types Utilities",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/utility-mediatypes/tree/9.2.4"
+                "source": "https://github.com/neos/utility-mediatypes/tree/9.2.5"
             },
             "funding": [
                 {
@@ -6378,7 +6378,7 @@
         },
         {
             "name": "neos/utility-objecthandling",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/utility-objecthandling.git",
@@ -6416,7 +6416,7 @@
             "description": "Flow array/object property and type utilities",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/utility-objecthandling/tree/9.2.4"
+                "source": "https://github.com/neos/utility-objecthandling/tree/9.2.5"
             },
             "funding": [
                 {
@@ -6428,7 +6428,7 @@
         },
         {
             "name": "neos/utility-opcodecache",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/utility-opcodecache.git",
@@ -6461,7 +6461,7 @@
             "description": "Flow Opcode Cache Utilities",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/utility-opcodecache/tree/9.2.4"
+                "source": "https://github.com/neos/utility-opcodecache/tree/9.2.5"
             },
             "funding": [
                 {
@@ -6473,7 +6473,7 @@
         },
         {
             "name": "neos/utility-pdo",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/utility-pdo.git",
@@ -6506,7 +6506,7 @@
             "description": "Flow PDO Utilities",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/utility-pdo/tree/9.2.4"
+                "source": "https://github.com/neos/utility-pdo/tree/9.2.5"
             },
             "funding": [
                 {
@@ -6518,7 +6518,7 @@
         },
         {
             "name": "neos/utility-schema",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/utility-schema.git",
@@ -6556,7 +6556,7 @@
             "description": "Flow Schema Utilities",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/utility-schema/tree/9.2.4"
+                "source": "https://github.com/neos/utility-schema/tree/9.2.5"
             },
             "funding": [
                 {
@@ -6568,7 +6568,7 @@
         },
         {
             "name": "neos/utility-unicode",
-            "version": "9.2.4",
+            "version": "9.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/utility-unicode.git",
@@ -6604,7 +6604,7 @@
             "description": "Flow Unicode Utilities",
             "homepage": "http://flow.neos.io",
             "support": {
-                "source": "https://github.com/neos/utility-unicode/tree/9.2.4"
+                "source": "https://github.com/neos/utility-unicode/tree/9.2.5"
             },
             "funding": [
                 {
@@ -6616,16 +6616,16 @@
         },
         {
             "name": "neos/workspace-ui",
-            "version": "9.2.0",
+            "version": "9.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neos/workspace-ui.git",
-                "reference": "0e9865fd78df85f9f90b39b1e799923110ebc796"
+                "reference": "6f4b0e0f5ce346931ec22e6ee0feb57af40bacf0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neos/workspace-ui/zipball/0e9865fd78df85f9f90b39b1e799923110ebc796",
-                "reference": "0e9865fd78df85f9f90b39b1e799923110ebc796",
+                "url": "https://api.github.com/repos/neos/workspace-ui/zipball/6f4b0e0f5ce346931ec22e6ee0feb57af40bacf0",
+                "reference": "6f4b0e0f5ce346931ec22e6ee0feb57af40bacf0",
                 "shasum": ""
             },
             "require": {
@@ -6691,7 +6691,7 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-10-09T07:35:22+00:00"
+            "time": "2026-12-01T09:21:42+00:00"
         },
         {
             "name": "psr/cache",
@@ -6947,16 +6947,16 @@
         },
         {
             "name": "psr/http-message",
-            "version": "1.1",
+            "version": "2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-fig/http-message.git",
-                "reference": "cb6ce4845ce34a8ad9e68117c10ee90a29919eba"
+                "reference": "402d35bcb92c70c026d1a6a9883f06b2ead23d71"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-fig/http-message/zipball/cb6ce4845ce34a8ad9e68117c10ee90a29919eba",
-                "reference": "cb6ce4845ce34a8ad9e68117c10ee90a29919eba",
+                "url": "https://api.github.com/repos/php-fig/http-message/zipball/402d35bcb92c70c026d1a6a9883f06b2ead23d71",
+                "reference": "402d35bcb92c70c026d1a6a9883f06b2ead23d71",
                 "shasum": ""
             },
             "require": {
@@ -6965,7 +6965,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.1.x-dev"
+                    "dev-master": "2.0.x-dev"
                 }
             },
             "autoload": {
@@ -6980,7 +6980,7 @@
             "authors": [
                 {
                     "name": "PHP-FIG",
-                    "homepage": "http://www.php-fig.org/"
+                    "homepage": "https://www.php-fig.org/"
                 }
             ],
             "description": "Common interface for HTTP messages",
@@ -6994,9 +6994,9 @@
                 "response"
             ],
             "support": {
-                "source": "https://github.com/php-fig/http-message/tree/1.1"
+                "source": "https://github.com/php-fig/http-message/tree/2.0"
             },
-            "time": "2023-04-04T09:50:52+00:00"
+            "time": "2023-04-04T09:54:51+00:00"
         },
         {
             "name": "psr/http-server-handler",
@@ -7692,7 +7692,7 @@
             "dist": {
                 "type": "path",
                 "url": "./DistributionPackages/Supertext.NeosTranslation",
-                "reference": "9b2c95696e2e1975109aea829af07f4099841771"
+                "reference": "22708f85449e9ed3c244e951aa302ff4efeeca88"
             },
             "require": {
                 "ext-dom": "*",
@@ -7734,16 +7734,16 @@
         },
         {
             "name": "symfony/console",
-            "version": "v6.4.50",
+            "version": "v6.4.51",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "955771637c0a01d5e91730aa8f63edae5190e2c7"
+                "reference": "3176cb05763b4690fd0b9f4073fa452c4c9163bb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/955771637c0a01d5e91730aa8f63edae5190e2c7",
-                "reference": "955771637c0a01d5e91730aa8f63edae5190e2c7",
+                "url": "https://api.github.com/repos/symfony/console/zipball/3176cb05763b4690fd0b9f4073fa452c4c9163bb",
+                "reference": "3176cb05763b4690fd0b9f4073fa452c4c9163bb",
                 "shasum": ""
             },
             "require": {
@@ -7808,7 +7808,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v6.4.50"
+                "source": "https://github.com/symfony/console/tree/v6.4.51"
             },
             "funding": [
                 {
@@ -7828,7 +7828,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-03T21:19:33+00:00"
+            "time": "2026-11-06T16:06:30+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -7974,16 +7974,16 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "58f57b6a33e3495f7f41e01258f1ae5ef76cccd2"
+                "reference": "3225b1890286c7f8f1b48aac013e8762b97679e7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/58f57b6a33e3495f7f41e01258f1ae5ef76cccd2",
-                "reference": "58f57b6a33e3495f7f41e01258f1ae5ef76cccd2",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/3225b1890286c7f8f1b48aac013e8762b97679e7",
+                "reference": "3225b1890286c7f8f1b48aac013e8762b97679e7",
                 "shasum": ""
             },
             "require": {
@@ -8021,7 +8021,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v8.1.11"
+                "source": "https://github.com/symfony/filesystem/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -8041,20 +8041,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T08:39:20+00:00"
+            "time": "2026-11-27T13:28:56+00:00"
         },
         {
             "name": "symfony/finder",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "a2902e479ba5691d20d51d100a715ea19ad2c837"
+                "reference": "79610bbc37de349047f9a85676f6aa5ce4308e51"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/a2902e479ba5691d20d51d100a715ea19ad2c837",
-                "reference": "a2902e479ba5691d20d51d100a715ea19ad2c837",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/79610bbc37de349047f9a85676f6aa5ce4308e51",
+                "reference": "79610bbc37de349047f9a85676f6aa5ce4308e51",
                 "shasum": ""
             },
             "require": {
@@ -8089,7 +8089,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v8.1.11"
+                "source": "https://github.com/symfony/finder/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -8109,7 +8109,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-02T10:58:30+00:00"
+            "time": "2026-11-27T14:09:33+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -8697,20 +8697,27 @@
         },
         {
             "name": "symfony/process",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "08aa69fa0998bb65a089f9e148a2c0f8b391398e"
+                "reference": "2c176461fd9614ffa1bb292ca7c95205d0e928c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/08aa69fa0998bb65a089f9e148a2c0f8b391398e",
-                "reference": "08aa69fa0998bb65a089f9e148a2c0f8b391398e",
+                "url": "https://api.github.com/repos/symfony/process/zipball/2c176461fd9614ffa1bb292ca7c95205d0e928c9",
+                "reference": "2c176461fd9614ffa1bb292ca7c95205d0e928c9",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1"
+            },
+            "conflict": {
+                "symfony/dependency-injection": "<8.1"
+            },
+            "require-dev": {
+                "symfony/config": "^7.4|^8.0",
+                "symfony/dependency-injection": "^8.1"
             },
             "type": "library",
             "autoload": {
@@ -8738,7 +8745,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v8.1.10"
+                "source": "https://github.com/symfony/process/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -8758,20 +8765,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:40:25+00:00"
+            "time": "2026-11-23T09:50:06+00:00"
         },
         {
             "name": "symfony/property-access",
-            "version": "v6.4.50",
+            "version": "v6.4.51",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/property-access.git",
-                "reference": "c846c1a79fa573d54990e5107882b3c539f92fc4"
+                "reference": "c28e814759423ec455fd327706d48481e9105d89"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/property-access/zipball/c846c1a79fa573d54990e5107882b3c539f92fc4",
-                "reference": "c846c1a79fa573d54990e5107882b3c539f92fc4",
+                "url": "https://api.github.com/repos/symfony/property-access/zipball/c28e814759423ec455fd327706d48481e9105d89",
+                "reference": "c28e814759423ec455fd327706d48481e9105d89",
                 "shasum": ""
             },
             "require": {
@@ -8819,7 +8826,7 @@
                 "reflection"
             ],
             "support": {
-                "source": "https://github.com/symfony/property-access/tree/v6.4.50"
+                "source": "https://github.com/symfony/property-access/tree/v6.4.51"
             },
             "funding": [
                 {
@@ -8839,27 +8846,27 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-01T12:20:14+00:00"
+            "time": "2026-11-06T10:18:11+00:00"
         },
         {
             "name": "symfony/property-info",
-            "version": "v7.4.23",
+            "version": "v7.4.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/property-info.git",
-                "reference": "1eeaa666bcd1864b883b98cad9e5188064ddac26"
+                "reference": "c92c42e58f2c1435561f4c35fc99690378fe0c3b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/property-info/zipball/1eeaa666bcd1864b883b98cad9e5188064ddac26",
-                "reference": "1eeaa666bcd1864b883b98cad9e5188064ddac26",
+                "url": "https://api.github.com/repos/symfony/property-info/zipball/c92c42e58f2c1435561f4c35fc99690378fe0c3b",
+                "reference": "c92c42e58f2c1435561f4c35fc99690378fe0c3b",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.2",
                 "symfony/deprecation-contracts": "^2.5|^3",
                 "symfony/string": "^6.4|^7.0|^8.0",
-                "symfony/type-info": "^7.4.7|^8.0.7"
+                "symfony/type-info": "^7.4.24|^8.1.12"
             },
             "conflict": {
                 "phpdocumentor/reflection-docblock": "<5.2|>=7",
@@ -8909,7 +8916,7 @@
                 "validator"
             ],
             "support": {
-                "source": "https://github.com/symfony/property-info/tree/v7.4.23"
+                "source": "https://github.com/symfony/property-info/tree/v7.4.24"
             },
             "funding": [
                 {
@@ -8929,7 +8936,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-02T10:56:49+00:00"
+            "time": "2026-11-23T18:53:28+00:00"
         },
         {
             "name": "symfony/serializer",
@@ -9122,16 +9129,16 @@
         },
         {
             "name": "symfony/stopwatch",
-            "version": "v8.1.0",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/stopwatch.git",
-                "reference": "21c07b026905d596e8379caeb115d87aa479499d"
+                "reference": "b9fd34eddfe49284ff011f1d1b8a64e2fc50fe3e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/stopwatch/zipball/21c07b026905d596e8379caeb115d87aa479499d",
-                "reference": "21c07b026905d596e8379caeb115d87aa479499d",
+                "url": "https://api.github.com/repos/symfony/stopwatch/zipball/b9fd34eddfe49284ff011f1d1b8a64e2fc50fe3e",
+                "reference": "b9fd34eddfe49284ff011f1d1b8a64e2fc50fe3e",
                 "shasum": ""
             },
             "require": {
@@ -9164,7 +9171,7 @@
             "description": "Provides a way to profile code",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/stopwatch/tree/v8.1.0"
+                "source": "https://github.com/symfony/stopwatch/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -9184,20 +9191,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-29T05:06:50+00:00"
+            "time": "2026-11-27T13:28:56+00:00"
         },
         {
             "name": "symfony/string",
-            "version": "v7.4.22",
+            "version": "v7.4.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "8dff7da3a56638f1d189c5368183294102de4ced"
+                "reference": "93c0ef02c1548d3b9498e8c4cc92f77106ca5d46"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/8dff7da3a56638f1d189c5368183294102de4ced",
-                "reference": "8dff7da3a56638f1d189c5368183294102de4ced",
+                "url": "https://api.github.com/repos/symfony/string/zipball/93c0ef02c1548d3b9498e8c4cc92f77106ca5d46",
+                "reference": "93c0ef02c1548d3b9498e8c4cc92f77106ca5d46",
                 "shasum": ""
             },
             "require": {
@@ -9255,7 +9262,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v7.4.22"
+                "source": "https://github.com/symfony/string/tree/v7.4.25"
             },
             "funding": [
                 {
@@ -9275,20 +9282,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-23T16:51:52+00:00"
+            "time": "2026-11-25T18:09:18+00:00"
         },
         {
             "name": "symfony/type-info",
-            "version": "v8.1.11",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/type-info.git",
-                "reference": "9fd1414061c4bbf953bcfc183b133cbfa0a73c73"
+                "reference": "5c580dedcbcd312b8544af28f0a6bb7cf375d4fc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/type-info/zipball/9fd1414061c4bbf953bcfc183b133cbfa0a73c73",
-                "reference": "9fd1414061c4bbf953bcfc183b133cbfa0a73c73",
+                "url": "https://api.github.com/repos/symfony/type-info/zipball/5c580dedcbcd312b8544af28f0a6bb7cf375d4fc",
+                "reference": "5c580dedcbcd312b8544af28f0a6bb7cf375d4fc",
                 "shasum": ""
             },
             "require": {
@@ -9296,10 +9303,13 @@
                 "psr/container": "^1.1|^2.0"
             },
             "conflict": {
-                "phpstan/phpdoc-parser": "<1.30"
+                "phpstan/phpdoc-parser": "<1.30",
+                "symfony/dependency-injection": "<8.1"
             },
             "require-dev": {
-                "phpstan/phpdoc-parser": "^1.30|^2.0"
+                "phpstan/phpdoc-parser": "^1.30|^2.0",
+                "symfony/config": "^7.4|^8.0",
+                "symfony/dependency-injection": "^8.1"
             },
             "type": "library",
             "autoload": {
@@ -9337,7 +9347,7 @@
                 "type"
             ],
             "support": {
-                "source": "https://github.com/symfony/type-info/tree/v8.1.11"
+                "source": "https://github.com/symfony/type-info/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -9357,20 +9367,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-02T10:58:30+00:00"
+            "time": "2026-11-16T12:56:42+00:00"
         },
         {
             "name": "symfony/var-exporter",
-            "version": "v8.1.10",
+            "version": "v8.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-exporter.git",
-                "reference": "e94442cdefc1df995528d26acb40d25c2d50504d"
+                "reference": "928c131f248af2221532d33c389d06b4575e9b38"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-exporter/zipball/e94442cdefc1df995528d26acb40d25c2d50504d",
-                "reference": "e94442cdefc1df995528d26acb40d25c2d50504d",
+                "url": "https://api.github.com/repos/symfony/var-exporter/zipball/928c131f248af2221532d33c389d06b4575e9b38",
+                "reference": "928c131f248af2221532d33c389d06b4575e9b38",
                 "shasum": ""
             },
             "require": {
@@ -9420,7 +9430,7 @@
                 "serialize"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-exporter/tree/v8.1.10"
+                "source": "https://github.com/symfony/var-exporter/tree/v8.2.0"
             },
             "funding": [
                 {
@@ -9440,20 +9450,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-22T14:30:01+00:00"
+            "time": "2026-10-22T14:35:59+00:00"
         },
         {
             "name": "symfony/yaml",
-            "version": "v6.4.50",
+            "version": "v6.4.51",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "0dddc068a050ce2e3608506cd9def5396ee9c626"
+                "reference": "03b7e09c39210dd687d9091ebc291924944bc43d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/0dddc068a050ce2e3608506cd9def5396ee9c626",
-                "reference": "0dddc068a050ce2e3608506cd9def5396ee9c626",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/03b7e09c39210dd687d9091ebc291924944bc43d",
+                "reference": "03b7e09c39210dd687d9091ebc291924944bc43d",
                 "shasum": ""
             },
             "require": {
@@ -9496,7 +9506,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v6.4.50"
+                "source": "https://github.com/symfony/yaml/tree/v6.4.51"
             },
             "funding": [
                 {
@@ -9516,7 +9526,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T07:42:47+00:00"
+            "time": "2026-11-10T17:31:22+00:00"
         },
         {
             "name": "typo3fluid/fluid",

@@ -171,7 +171,7 @@ php Tests/SdkTest.php            # Guzzle transport + bundled SDK round trip (mo
                                  # needs Guzzle from vendor/ or demo/Packages/Libraries (composer install --working-dir=demo)
 ```
 
-CI (`.github/workflows/ci.yml`) lints all PHP files on 8.2, 8.3, 8.4 and 8.5, runs the version, reporting, translation file, language mapping and interface strings tests and syntax-checks the demo entrypoint on every push and pull request; the *PHPStan* job installs the demo's locked Neos (on PHP 8.4, which Neos 9.2 needs), runs `Tests/SdkTest.php` and PHPStan (see *Code quality and security checks*).
+CI (`.github/workflows/ci.yml`) lints all PHP files on 8.2, 8.3, 8.4, 8.5 and 8.6, runs the version, reporting, translation file, language mapping and interface strings tests and syntax-checks the demo entrypoint on every push and pull request; the *PHPStan* job installs the demo's locked Neos (on PHP 8.4, which Neos 9.2 needs), runs `Tests/SdkTest.php` and PHPStan (see *Code quality and security checks*).
 
 End to end by hand (before a release): fresh demo, stand-in with `STAND_IN_PREFIX=1`, then (a) `supertext:translate` into French and (b) *Create and copy* into Italian in the UI as the editor; every visible text must be translated, the workspace must show the changes, and publishing must work. `Tests/Docs/screenshots.mjs` runs (b) automatically, `Tests/E2E/live.mjs` runs *Create and copy* against the live API (see *End-to-end tests*).
 
