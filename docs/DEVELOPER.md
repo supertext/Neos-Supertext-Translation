@@ -314,6 +314,7 @@ Dependabot (`.github/dependabot.yml`) opens weekly pull requests: minor and patc
 Major updates the package can't take are ignored in `.github/dependabot.yml`:
 
 - `guzzlehttp/guzzle` >=8: Guzzle 8 needs `guzzlehttp/psr7` 3, but Neos/Flow (`neos/http-factories`, up to Neos 9.2) require psr7 1 or 2, so it can't be installed next to Neos.
+- `php` image (demo) minor lines (8.5 → 8.6): a new PHP line for the demo is a decision; on `php:8.6-apache` the demo's `composer install` fails (December 2026), so the demo stays on `php:8.5-apache` (its digest is still updated).
 
 Remove a rule when Neos allows the newer version.
 

@@ -51,6 +51,10 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      # A new PHP line (8.5 → 8.6) is a decision too: the CMS and the demo's locked packages
+      # have to support it first (php:8.6 broke the demo in December 2026).
+      - dependency-name: "php"
+        update-types: ["version-update:semver-minor"]
     groups:
       docker:
         patterns: ["*"]
