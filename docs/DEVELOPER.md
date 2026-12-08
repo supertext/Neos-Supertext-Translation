@@ -51,7 +51,7 @@ Rich text (inline-editable/RichTextEditor properties) is sent as one `data-st-id
 
 ## Version reports, API key check and ping (Commando Center)
 
-Every Supertext plugin reports to the Supertext Commando Center (Commando-Center-Supertext-Translation → `docs/DEVELOPER.md` → *Report protocol*); the protocol is the `InstallationReporter` of **Supertext Plugin Health** (bundled, see below), the key check is the SDK's `Client::checkApiKey()`. Neos has no settings form, so there is no `afterSettingsSaved`:
+Every Supertext plugin reports to the Supertext Commando Center (PluginHealth-Supertext-Translation → `docs/DEVELOPER.md` → *Report protocol*); the protocol is the `InstallationReporter` of **Supertext Plugin Health** (bundled, see below), the key check is the SDK's `Client::checkApiKey()`. Neos has no settings form, so there is no `afterSettingsSaved`:
 
 | When | Reporter call | Where |
 | --- | --- | --- |
@@ -70,12 +70,12 @@ Every Supertext plugin reports to the Supertext Commando Center (Commando-Center
 
 ## Supertext Plugin Health
 
-[Supertext Plugin Health](https://github.com/Supertext/Commando-Center-Supertext-Translation/tree/main/plugin-health) (MIT, no dependencies) is the plugin side of the Commando Center: version reports, the API key check result and the ping answer. It lives in the Commando Center's repository (`plugin-health/`) and doesn't need the SDK: `Reporting\Reporting` passes it the SDK's key check (`CallableKeyChecker` over `Client::checkApiKey()` and `Protocol::apiKeyFingerprint()`) and `Supertext::SDK_VERSION`. Its `ReporterState` is the same JSON the SDK 0.1–0.2 reporter stored, so sites keep their history (no new `installed` report).
+[Supertext Plugin Health](https://github.com/Supertext/PluginHealth-Supertext-Translation/tree/main/plugin-health) (MIT, no dependencies) is the plugin side of the Commando Center: version reports, the API key check result and the ping answer. It lives in the Commando Center's repository (`plugin-health/`) and doesn't need the SDK: `Reporting\Reporting` passes it the SDK's key check (`CallableKeyChecker` over `Client::checkApiKey()` and `Protocol::apiKeyFingerprint()`) and `Supertext::SDK_VERSION`. Its `ReporterState` is the same JSON the SDK 0.1–0.2 reporter stored, so sites keep their history (no new `installed` report).
 
 **Bundled copy:** `lib/supertext-plugin-health/` (the PHP `src/`, `LICENSE`, `COMMIT`, `VERSION`, a short README), namespace changed from `Supertext\PluginHealth` to `Supertext\NeosTranslation\PluginHealth`, autoloaded by `composer.json`, excluded from Flow's object management like the SDK and only scanned (not analysed) by PHPStan.
 
-- Update it with `scripts/vendor-plugin-health.sh [commit-or-branch]`, e.g. `scripts/vendor-plugin-health.sh plugin-health-v0.4.0` (default `main`; `PLUGIN_HEALTH_DIR=<clone>` uses a local clone of Commando-Center-Supertext-Translation), run the tests, and commit with a CHANGELOG entry.
-- Never edit the copy: fix it in Commando-Center-Supertext-Translation → `plugin-health/`, then re-run the script.
+- Update it with `scripts/vendor-plugin-health.sh [commit-or-branch]`, e.g. `scripts/vendor-plugin-health.sh plugin-health-v0.4.0` (default `main`; `PLUGIN_HEALTH_DIR=<clone>` uses a local clone of PluginHealth-Supertext-Translation), run the tests, and commit with a CHANGELOG entry.
+- Never edit the copy: fix it in PluginHealth-Supertext-Translation → `plugin-health/`, then re-run the script.
 
 ## Translation files (Management → Supertext, supertext:export, supertext:import)
 

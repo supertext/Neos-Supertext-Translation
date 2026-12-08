@@ -17,7 +17,7 @@ use Supertext\NeosTranslation\Sdk\V1\Protocol;
 
 /**
  * Version reports to the Supertext Commando Center, the automatic API key check and the
- * callback ping (Commando-Center-Supertext-Translation → docs/DEVELOPER.md → Report
+ * callback ping (PluginHealth-Supertext-Translation → docs/DEVELOPER.md → Report
  * protocol). The protocol is Supertext Plugin Health's InstallationReporter (bundled in
  * lib/supertext-plugin-health), the key check is the SDK's Client::checkApiKey(); this class
  * only gives them what Neos knows and keeps the state in a StateStorage. Plain PHP (no Flow), so it is unit-tested
