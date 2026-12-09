@@ -1,5 +1,7 @@
 # Supertext Translation for Neos
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17906/badge)](https://www.bestpractices.dev/projects/17906)
+
 Translates pages and content with **Supertext AI** the moment an editor creates them in another language in Neos — via the language menu's *Create and copy* (or *Create empty*) dialog, or the `supertext:translate` command. No new workflow: editors keep using Neos' own content dimensions.
 
 Works with Neos 9.0+ (tested on 9.1 and 9.2), PHP 8.2+.
@@ -128,6 +130,8 @@ Supertext offers AI and professional translation plugins for these systems:
 ## Support
 
 Questions, problems or ideas? Use the [Supertext support form](https://integrations.supertext.com/en/support?platform=neos): describe what happened and you get an answer by email, in your language. Requests are tracked as issues in this repository, without your name and email address. Developers are welcome to open issues and pull requests here directly. Security issues: see [SECURITY.md](SECURITY.md).
+
+Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
