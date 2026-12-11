@@ -35,7 +35,7 @@ RUN rm -rf DistributionPackages/Supertext.NeosTranslation/demo \
  && VERSION="$version" php -r '$f = "DistributionPackages/Supertext.NeosTranslation/composer.json"; $j = json_decode(file_get_contents($f), true, 512, JSON_THROW_ON_ERROR); $j["version"] = getenv("VERSION"); file_put_contents($f, json_encode($j, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . "\n");' \
  && composer install --no-dev --no-interaction --no-progress --optimize-autoloader \
  && composer update supertext/neos-translation --no-dev --no-interaction --no-progress --optimize-autoloader \
- && V="$version" php -r 'require "vendor/autoload.php"; $v = Composer\InstalledVersions::getPrettyVersion("supertext/neos-translation"); if ($v !== getenv("V")) { fwrite(STDERR, "supertext/neos-translation is $v, expected " . getenv("V") . "\n"); exit(1); }'
+ && V="$version" php -r 'require "Packages/Libraries/autoload.php"; $v = Composer\InstalledVersions::getPrettyVersion("supertext/neos-translation"); if ($v !== getenv("V")) { fwrite(STDERR, "supertext/neos-translation is $v, expected " . getenv("V") . "\n"); exit(1); }'
 
 COPY demo/Settings.yaml Configuration/Settings.yaml
 COPY demo/apache.conf /etc/apache2/sites-available/000-default.conf
