@@ -243,6 +243,8 @@ The public demo is a container built from `demo/Dockerfile`: Neos 9.2 with the o
 
 **Deploys:** Railway watches `main` and rebuilds on every push.
 
+**Version and address in the version reports:** the image gives its copy of the package the newest released version (the first `## X.Y.Z` section of `CHANGELOG.md`) and runs `composer update supertext/neos-translation`, so the demo reports `1.1.0` and not `dev-main` (the repository's `composer.json` keeps no version; Composer takes it from the Git tag). On Railway, `demo/entrypoint.sh` writes `Configuration/Settings.Railway.yaml` with `Neos.Flow.http.baseUri` = `https://$RAILWAY_PUBLIC_DOMAIN/`, so links and the reported site address use the public domain and not the host of Railway's healthcheck (`healthcheck.railway.app`). Without `RAILWAY_PUBLIC_DOMAIN` (local runs, CI) Flow detects the address from the request as before.
+
 | File | Purpose |
 | --- | --- |
 | `Dockerfile` | `php:8.5-apache` + extensions (`pdo_mysql`, `intl`, `gd`, …), `composer install` from the lock file; the package is copied to `DistributionPackages/Supertext.NeosTranslation` |

@@ -17,6 +17,15 @@ PORT="${PORT:-80}"
 sed -ri "s/^Listen .*/Listen ${PORT}/" /etc/apache2/ports.conf
 sed -ri "s/<VirtualHost \*:[0-9]+>/<VirtualHost *:${PORT}>/" /etc/apache2/sites-available/000-default.conf
 
+# The site's public address on Railway, so links and the version reports use it instead of whatever host a
+# request came in on (Railway's healthcheck calls healthcheck.railway.app). Flow also loads Settings.*.yaml.
+# Without RAILWAY_PUBLIC_DOMAIN (local runs, CI) Flow keeps detecting it from the request.
+if [ -n "${RAILWAY_PUBLIC_DOMAIN:-}" ]; then
+  printf "Neos:\n  Flow:\n    http:\n      baseUri: 'https://%s/'\n" "$RAILWAY_PUBLIC_DOMAIN" > Configuration/Settings.Railway.yaml
+else
+  rm -f Configuration/Settings.Railway.yaml
+fi
+
 # Uploaded assets live on the volume; the database holds everything else.
 mkdir -p "$DATA/Persistent"
 if [ ! -L "$APP/Data/Persistent" ]; then

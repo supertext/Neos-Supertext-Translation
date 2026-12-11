@@ -26,8 +26,16 @@ WORKDIR /var/www/neos
 COPY demo/composer.json demo/composer.lock ./
 COPY demo/DistributionPackages DistributionPackages/
 COPY . DistributionPackages/Supertext.NeosTranslation/
+# The demo is built from a branch, so Composer would call the package "dev-main" and the demo would report that
+# to Plugin Health. Give the copy in the image the newest released version from CHANGELOG.md instead (only here:
+# composer.json in the repository has no version, Composer takes it from the Git tag), then let Composer pick it up.
 RUN rm -rf DistributionPackages/Supertext.NeosTranslation/demo \
- && composer install --no-dev --no-interaction --no-progress --optimize-autoloader
+ && version=$(sed -n 's/^## \([0-9][0-9]*\.[0-9][0-9]*\.[0-9][0-9]*\) .*/\1/p' DistributionPackages/Supertext.NeosTranslation/CHANGELOG.md | head -n 1) \
+ && test -n "$version" \
+ && VERSION="$version" php -r '$f = "DistributionPackages/Supertext.NeosTranslation/composer.json"; $j = json_decode(file_get_contents($f), true, 512, JSON_THROW_ON_ERROR); $j["version"] = getenv("VERSION"); file_put_contents($f, json_encode($j, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES) . "\n");' \
+ && composer install --no-dev --no-interaction --no-progress --optimize-autoloader \
+ && composer update supertext/neos-translation --no-dev --no-interaction --no-progress --optimize-autoloader \
+ && V="$version" php -r 'require "vendor/autoload.php"; $v = Composer\InstalledVersions::getPrettyVersion("supertext/neos-translation"); if ($v !== getenv("V")) { fwrite(STDERR, "supertext/neos-translation is $v, expected " . getenv("V") . "\n"); exit(1); }'
 
 COPY demo/Settings.yaml Configuration/Settings.yaml
 COPY demo/apache.conf /etc/apache2/sites-available/000-default.conf
