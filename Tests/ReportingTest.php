@@ -121,7 +121,7 @@ $make = static function (MemoryStorage $storage, FakeTransport $transport, bool 
 // 1. Ping endpoint: answers exactly as Plugin Health says; 404 while reports are off.
 $ping = Reporting::ping('abcdefghijklmnop0123', true);
 $check('ping ok status', $ping->status, 200);
-$check('ping ok body', $ping->body, '{"ok":true,"plugin":"Neos-Supertext-Translation","challenge":"abcdefghijklmnop0123"}');
+$check('ping ok body', $ping->body, '{"ok":true,"plugin":"neos-supertext-translation","challenge":"abcdefghijklmnop0123"}');
 $check('ping headers', $ping->headers, ['Content-Type' => 'application/json', 'Cache-Control' => 'no-store']);
 $check('ping bad challenge', Reporting::ping('<script>', true)->status, 400);
 $check('ping missing challenge', Reporting::ping(null, true)->status, 400);
@@ -151,7 +151,7 @@ $report = $transport->lastReport();
 $userAgent = $transport->requests[0]->headers['User-Agent'] ?? '';
 $check('first request', $transport->take(), ['GET features', 'report installed']);
 $check('first request sent', $result?->sent, true);
-$check('report plugin', $report['plugin'] ?? null, ['name' => 'Neos-Supertext-Translation', 'version' => '0.3.0']);
+$check('report plugin', $report['plugin'] ?? null, ['name' => 'neos-supertext-translation', 'version' => '0.3.0']);
 $check('report system', $report['system'] ?? null, ['name' => 'Neos', 'version' => '9.1.2']);
 $check('report runtime', ($report['runtime']['name'] ?? null), 'PHP');
 $check('report site', $report['site_url'] ?? null, SITE);

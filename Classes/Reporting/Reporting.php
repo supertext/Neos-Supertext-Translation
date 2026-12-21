@@ -31,6 +31,8 @@ final class Reporting
 {
     /** The GitHub repository name; the center reads the latest release from it. */
     public const PLUGIN_NAME = 'Neos-Supertext-Translation';
+    /** The plugin's slug for Supertext Plugin Health: its GitHub repository name in lower case (integrations-demo-assets → DEMOS.md). */
+    public const PLUGIN_SLUG = 'neos-supertext-translation';
     public const SYSTEM_NAME = 'Neos';
     /** Path of the ping route below the site URL (PingMiddleware). */
     public const PING_PATH = 'supertext/ping';
@@ -90,7 +92,7 @@ final class Reporting
     /** The ping route's answer (status, headers and body exactly as Plugin Health returns them). */
     public static function ping(mixed $challenge, bool $enabled): PingResponse
     {
-        return InstallationReporter::pingResponse(is_string($challenge) ? $challenge : null, self::PLUGIN_NAME, $enabled);
+        return InstallationReporter::pingResponse(is_string($challenge) ? $challenge : null, self::PLUGIN_SLUG, $enabled);
     }
 
     /** Remembers the site URL seen on a back-end request, for CLI runs that have no request. */
@@ -135,7 +137,7 @@ final class Reporting
         return new InstallationReporter(
             enabled: ($enabled ?? $this->enabled) && $siteUrl !== null,
             siteUrl: $siteUrl ?? '',
-            pluginName: self::PLUGIN_NAME,
+            pluginName: self::PLUGIN_SLUG,
             pluginVersion: $this->pluginVersion,
             systemName: self::SYSTEM_NAME,
             keyChecker: new CallableKeyChecker(

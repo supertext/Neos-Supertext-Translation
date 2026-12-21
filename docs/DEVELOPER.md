@@ -63,7 +63,7 @@ Every Supertext plugin reports to the Supertext Commando Center (PluginHealth-Su
 
 - Runs synchronously (Flow middlewares have no after-response hook), but is usually a cache read: Supertext is only called when the key changed (10 s max), the center only when something is due (3 s max), and a failed report blocks further attempts for an hour.
 - **Setting:** `versionReports` (default `true`) via `InstallationReporter::reportsEnabled()`, so `SUPERTEXT_VERSION_REPORTS` wins. Off: nothing is sent, the ping answers 404, the key check still runs.
-- **Options:** plugin `Neos-Supertext-Translation` (GitHub repository name), version from `PackageVersion` (Composer), system `Neos` with the `neos/neos` version, runtime PHP, callback `<site URL>/supertext/ping`.
+- **Options:** plugin `neos-supertext-translation` (GitHub repository name), version from `PackageVersion` (Composer), system `Neos` with the `neos/neos` version, runtime PHP, callback `<site URL>/supertext/ping`.
 - **Site URL:** `Neos.Flow.http.baseUri`, else the default site's primary domain, else the base URI of the last back-end request (stored). Without any, the reporter runs with reports disabled (key check only).
 - **State:** `ReporterState` as JSON under `reporter`, the remembered site URL under `siteUrl`, in the persistent cache `Supertext_NeosTranslation_State`. The key's fingerprint stays there; the key itself is never stored, logged or reported. Storage errors are logged at debug level and ignored.
 - `SUPERTEXT_REPORT_URL` points reports elsewhere (tests, the stand-in's `POST /report`).

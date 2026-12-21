@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Changed: version reports and the ping answer name the plugin by its slug, `neos-supertext-translation`: the GitHub repository name in lower case, the identifier Supertext uses for it everywhere (admin plane, platform-api, Plugin Health). It sent `Neos-Supertext-Translation` before; Plugin Health maps the old name, so the installation keeps its history. Requests to the Supertext API keep their User-Agent.
 - Added: tested with PHP 8.6 (CI runs the tests on PHP 8.2 to 8.6). The demo runs Neos 9.2.2.
 
 ## 1.1.0 — 2026-11-26
