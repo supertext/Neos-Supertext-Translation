@@ -4,6 +4,8 @@
 
 - Changed: version reports and the ping answer name the plugin by its slug, `neos-supertext-translation`: the GitHub repository name in lower case, the identifier Supertext uses for it everywhere (admin plane, platform-api, Plugin Health). It sent `Neos-Supertext-Translation` before; Plugin Health maps the old name, so the installation keeps its history. Requests to the Supertext API keep their User-Agent.
 - Added: tested with PHP 8.6 (CI runs the tests on PHP 8.2 to 8.6). The demo runs Neos 9.2.2.
+- Changed: bundled Supertext SDK 0.7.0 → 0.8.3. Importing a reviewed HTML translation file now accepts a link or image address that is exactly the one in the current source; before, such a segment could be refused as `invalid_markup`. The SDK also brings Supertext's platform API (API v2), which the package doesn't use yet.
+- Changed: demo dependencies refreshed (Guzzle 7.19.1, Symfony patch releases); test tooling Playwright 1.66.1, Semgrep 1.190.0.
 
 ## 1.1.0 — 2026-11-26
 
