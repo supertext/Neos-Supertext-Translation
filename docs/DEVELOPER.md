@@ -134,7 +134,7 @@ The stand-in (`Tests/Docs/stand-in.mjs`) rejects bare targets and regional sourc
 
 ## Local development
 
-You need PHP 8.2+, Composer, a MariaDB/MySQL and Node 20+ (stand-in API, screenshots).
+You need PHP 8.3+, Composer, a MariaDB/MySQL and Node 24+ (stand-in API, screenshots).
 
 ```bash
 composer create-project neos/neos-base-distribution neos && cd neos

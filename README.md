@@ -6,7 +6,7 @@
 
 Translates pages and content with **Supertext AI** the moment an editor creates them in another language in Neos — via the language menu's *Create and copy* (or *Create empty*) dialog, or the `supertext:translate` command. No new workflow: editors keep using Neos' own content dimensions.
 
-Works with Neos 9.0+ (tested on 9.1 and 9.2), PHP 8.2+.
+Works with Neos 9.0+ (tested on 9.1 and 9.2), PHP 8.3+.
 
 ![Demo: an editor opens the English page “Text & images” in Neos, switches the language menu to Deutsch, chooses Create and copy and gets the page translated into German by Supertext](docs/images/demo.gif)
 
