@@ -4,7 +4,7 @@
 # Needs a MariaDB/MySQL database (DB_* variables) and a volume at /data for uploads.
 # See docs/DEVELOPER.md -> Demo.
 
-FROM php:8.5-apache@sha256:256c25149bca6639f538ece3c5dda90684409227dec546b87ca174950569b8f1
+FROM php:8.5-apache@sha256:482f5e761acf3dae9115046094165205ec33f6492de9d0f1fc714a634f2b2d5e
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
